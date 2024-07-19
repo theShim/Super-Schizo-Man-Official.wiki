@@ -1,4 +1,3 @@
-Welcome to the Devlog. I'll post about any new additions that were pretty big, I found interesting and any problem solving I had to do.
 
 # 19/07/2024 | New Beginnings
 
