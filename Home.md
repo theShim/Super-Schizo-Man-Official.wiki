@@ -1,1 +1,1 @@
-Welcome to the Super-Schizo-Man-Official wiki!
+Welcome to the Super Schizo Man wiki!
