@@ -15,3 +15,7 @@ https://github.com/user-attachments/assets/7799e17e-2c4e-4f72-8a7b-a7fc58ee757e
 I ended up adding auto-tiling with some randomness for certain tiles depending on how you configure it. Ideally, I would want it to be configurable within the GUI but that'll take a lot of effort for something I just need to hardcode in.
 
 https://github.com/user-attachments/assets/a8822beb-c2de-45c3-b374-ea679e95e806
+
+With a basic save and load function, and some darkening to layers further in the background, that should be it for the level editor.
+
+![image](https://github.com/user-attachments/assets/59569c01-f1a0-4517-ada9-b7097ed1c280)
