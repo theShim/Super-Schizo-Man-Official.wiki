@@ -18,3 +18,7 @@ https://github.com/user-attachments/assets/a8822beb-c2de-45c3-b374-ea679e95e806
 With a basic save and load function, and some darkening to layers further in the background, that should be it for the level editor.
 
 ![image](https://github.com/user-attachments/assets/59569c01-f1a0-4517-ada9-b7097ed1c280)
+
+## 20/07/2024 | Offgrid Tiles
+
+Completely forgot about them, but they're added now. Added them to the tab menu too.
